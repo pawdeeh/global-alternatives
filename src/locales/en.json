@@ -1,0 +1,1191 @@
+{  "ui": {
+    "heading": "Global alternatives to ",
+    "button": "Dismiss"
+  },
+  "brands": {
+    "adobe": {
+      "companyName": "Adobe",
+      "alternatives": [
+        {
+          "id": "affinity",
+          "name": "Affinity (🇬🇧 UK)",
+          "description": "Professional photo and design apps",
+          "url": "https://affinity.serif.com"
+        },
+        {
+          "id": "photopea",
+          "name": "Photopea (🇨🇿 Czech Republic)",
+          "description": "Browser-based Photoshop alternative",
+          "url": "https://www.photopea.com"
+        },
+        {
+          "id": "krita",
+          "name": "Krita (🌍 Open Source)",
+          "description": "Open source digital painting",
+          "url": "https://krita.org"
+        },
+        {
+          "id": "scribus",
+          "name": "Scribus (🌍 Open Source)",
+          "description": "Desktop publishing software",
+          "url": "https://www.scribus.net"
+        }
+      ],
+      "hostnamePatterns": ["adobe.com", "www.adobe.com"]
+    },
+    "apple": {
+      "companyName": "Apple",
+      "alternatives": [
+        {          
+          "id": "fairphone",
+          "name": "Fairphone (🇳🇱 Netherlands)",
+          "description": "Sustainable smartphone alternative",
+          "url": "https://www.fairphone.com"
+        },
+        {
+          "id": "shiftphone",
+          "name": "Shiftphone (🇩🇪 Germany)",
+          "description": "Modular and repairable smartphones",
+          "url": "https://shiftphones.com"
+        },
+        {
+          "id": "gigaset",
+          "name": "Gigaset (🇩🇪 Germany)",
+          "description": "Smartphones focusing on privacy and quality",
+          "url": "https://www.gigaset.com"
+        }
+      ],
+      "hostnamePatterns": ["www.apple.com", "apple.com", "iphone.apple.com", "macbook.apple.com"]
+    },
+    "airbnb": {
+      "companyName": "Airbnb",
+      "alternatives": [
+        {
+          "id": "fairbnb",
+          "name": "Fairbnb (🇪🇺 EU)",
+          "description": "Ethical vacation rentals",
+          "url": "https://fairbnb.coop"
+        },
+        {
+          "id": "gitesdefrance",
+          "name": "Gîtes de France (🇫🇷 France)",
+          "description": "French rural stays",
+          "url": "https://www.gites-de-france.com"
+        },
+        {
+          "id": "9flats",
+          "name": "9flats (🇩🇪 Germany)",
+          "description": "European short-term rentals",
+          "url": "https://www.9flats.com"
+        }
+      ],
+      "hostnamePatterns": ["airbnb.com", "www.airbnb.com"]
+    },
+    "amazon": {
+      "companyName": "Amazon",
+      "alternatives": [
+        {
+          "id": "bol",
+          "name": "Bol.com (🇳🇱 Netherlands)",
+          "description": "General e-commerce marketplace",
+          "url": "https://www.bol.com"
+        },
+        {
+          "id": "fnac",
+          "name": "Fnac (🇫🇷 France)",
+          "description": "Retailer of electronics and media",
+          "url": "https://www.fnac.com"
+        },
+        {
+          "id": "alza",
+          "name": "Alza (🇨🇿 Czech Republic)",
+          "description": "Online electronics retailer",
+          "url": "https://www.alza.cz"
+        },
+        {
+          "id": "cdiscount",
+          "name": "Cdiscount (🇫🇷 France)",
+          "description": "French e-commerce platform",
+          "url": "https://www.cdiscount.com"
+        },
+        {
+          "id": "otto",
+          "name": "Otto Group (🇩🇪 Germany)",
+          "description": "German e-commerce and retail group",
+          "url": "https://www.otto.de"
+        },
+        {
+          "id": "manomano",
+          "name": "ManoMano (🇫🇷 France)",
+          "description": "DIY and gardening marketplace",
+          "url": "https://www.manomano.fr"
+        }
+      ],
+      "hostnamePatterns": ["www.amazon.com", "prime.amazon.com"]
+    },
+    "amazon_s3": {
+      "companyName": "Amazon S3",
+      "alternatives": [
+        {
+          "id": "scaleway",
+          "name": "Scaleway Object Storage (🇫🇷 France)",
+          "description": "European cloud object storage",
+          "url": "https://www.scaleway.com/en/object-storage/"
+        },
+        {
+          "id": "exoscale",
+          "name": "Exoscale Object Storage (🇨🇭 Switzerland)",
+          "description": "Swiss cloud object storage",
+          "url": "https://www.exoscale.com/object-storage/"
+        },
+        {
+          "id": "hetzner",
+          "name": "Hetzner Object Storage (🇩🇪 Germany)",
+          "description": "Affordable German cloud storage",
+          "url": "https://www.hetzner.com/storage/object-storage"
+        },
+        {
+          "id": "fuga",
+          "name": "Fuga Cloud Object Store (🇳🇱 Netherlands)",
+          "description": "Dutch cloud storage provider",
+          "url": "https://fuga.cloud/object-storage/"
+        },
+        {
+          "id": "contabo",
+          "name": "Contabo Object Storage (🇩🇪 Germany)",
+          "description": "German cloud storage services",
+          "url": "https://contabo.com/?show=object-storage"
+        }
+      ],
+      "hostnamePatterns": ["s3.amazonaws.com", "amazonaws.com", "aws.amazon.com"]
+    },
+    "canva": {
+      "companyName": "Canva",
+      "alternatives": [
+        {
+          "id": "vectr",
+          "name": "Vectr (🌍 Free & Open)",
+          "description": "Simple and free vector design",
+          "url": "https://vectr.com"
+        },
+        {
+          "id": "gravit",
+          "name": "Gravit Designer (🇦🇹 Austria)",
+          "description": "Cross-platform design tool",
+          "url": "https://www.designer.io/en/"
+        }
+      ],
+      "hostnamePatterns": ["canva.com", "www.canva.com"]
+    },
+    "cloudflare": {
+      "companyName": "Cloudflare",
+      "alternatives": [
+        {
+          "id": "infomaniak",
+          "name": "Infomaniak (🇨🇭 Switzerland)",
+          "description": "Swiss hosting and CDN services",
+          "url": "https://www.infomaniak.com"
+        },
+        {
+          "id": "ovhcloud",
+          "name": "OVHcloud (🇫🇷 France)",
+          "description": "EU cloud infrastructure provider",
+          "url": "https://www.ovhcloud.com"
+        },
+        {
+          "id": "hetzner",
+          "name": "Hetzner (🇩🇪 Germany)",
+          "description": "Dedicated servers and cloud",
+          "url": "https://www.hetzner.com"
+        },
+        {
+          "id": "bunny",
+          "name": "Bunny.net (🇸🇮 Slovenia)",
+          "description": "Privacy-focused content delivery and edge storage",
+          "url": "https://bunny.net"
+        }
+      ],
+      "hostnamePatterns": ["cloudflare.com", "www.cloudflare.com"]
+    },
+    "coursera": {
+      "companyName": "Coursera",
+      "alternatives": [
+        {
+          "id": "futurelearn",
+          "name": "FutureLearn (🇬🇧 UK)",
+          "description": "Online courses from UK universities",
+          "url": "https://www.futurelearn.com"
+        },
+        {
+          "id": "iversity",
+          "name": "iversity (🇩🇪 Germany)",
+          "description": "European online education platform",
+          "url": "https://iversity.org"
+        }
+      ],
+      "hostnamePatterns": ["coursera.org", "www.coursera.org"]
+    },
+    "digitalocean": {
+      "companyName": "DigitalOcean",
+      "alternatives": [
+        {
+          "id": "hetzner",
+          "name": "Hetzner Cloud (🇩🇪 Germany)",
+          "description": "Affordable cloud infrastructure",
+          "url": "https://www.hetzner.com/cloud"
+        },
+        {
+          "id": "scaleway",
+          "name": "Scaleway (🇫🇷 France)",
+          "description": "Cloud services with privacy focus",
+          "url": "https://www.scaleway.com"
+        }
+      ],
+      "hostnamePatterns": ["digitalocean.com", "www.digitalocean.com"]
+    },
+    "dropbox": {
+      "companyName": "Dropbox",
+      "alternatives": [
+        {
+          "id": "nextcloud",
+          "name": "Nextcloud (🇪🇺 EU)",
+          "description": "Self-hosted file sync and sharing",
+          "url": "https://nextcloud.com"
+        },
+        {
+          "id": "owncloud",
+          "name": "ownCloud (🇩🇪 Germany)",
+          "description": "Open source file sharing platform",
+          "url": "https://owncloud.com"
+        }
+      ],
+      "hostnamePatterns": ["www.dropbox.com", "dropbox.com"]
+    },
+    "eventbrite": {
+      "companyName": "Eventbrite",
+      "alternatives": [
+        {
+          "id": "pretix",
+          "name": "Pretix (🇩🇪 Germany)",
+          "description": "Open source event ticketing",
+          "url": "https://pretix.eu"
+        },
+        {
+          "id": "tickettailor",
+          "name": "TicketTailor (🇬🇧 UK)",
+          "description": "Affordable event ticketing system",
+          "url": "https://www.tickettailor.com"
+        }
+      ],
+      "hostnamePatterns": ["eventbrite.com", "www.eventbrite.com"]
+    },
+    "figma": {
+      "companyName": "Figma",
+      "alternatives": [
+        {
+          "id": "penpot",
+          "name": "Penpot (🇪🇸 Spain)",
+          "description": "Open-source design and prototyping tool",
+          "url": "https://penpot.app"
+        },
+        {
+          "id": "akira",
+          "name": "Akira (🇪🇺 EU, Open Source)",
+          "description": "Native Linux UI/UX design tool",
+          "url": "https://akiraux.org"
+        }
+      ],
+      "hostnamePatterns": ["figma.com", "www.figma.com"]
+    },
+    "facebook": {
+      "companyName": "Facebook",
+      "alternatives": [
+        {
+          "id": "mastodon",
+          "name": "Mastodon (🌍 Decentralized, EU servers)",
+          "description": "Decentralized social network",
+          "url": "https://mastodon.social"
+        },
+        {
+          "id": "diaspora",
+          "name": "Diaspora* (🌍 Decentralized)",
+          "description": "Privacy-focused social network",
+          "url": "https://diasporafoundation.org"
+        },
+        {
+          "id": "friendica",
+          "name": "Friendica (Decentralized)",
+          "description": "Distributed social network platform",
+          "url": "https://friendi.ca"
+        },
+        {
+          "id": "hubzilla",
+          "name": "Hubzilla (Decentralized)",
+          "description": "Decentralized identity and communications",
+          "url": "https://hubzilla.org"
+        }
+      ],
+      "hostnamePatterns": ["www.facebook.com", "facebook.com", "m.facebook.com"]
+    },
+    "github": {
+      "companyName": "GitHub",
+      "alternatives": [
+        {
+          "id": "codeberg",
+          "name": "Codeberg (🇩🇪 Germany)",
+          "description": "Open source Git hosting",
+          "url": "https://codeberg.org"
+        },
+        {
+          "id": "gitlab",
+          "name": "GitLab (🇳🇱 EU-hosted)",
+          "description": "DevOps platform and Git hosting",
+          "url": "https://gitlab.com"
+        },
+        {
+          "id": "gitea",
+          "name": "Gitea (Self-hosted)",
+          "description": "Lightweight self-hosted Git service",
+          "url": "https://gitea.io"
+        },
+        {
+          "id": "forgejo",
+          "name": "Forgejo (🇪🇺 EU, Open Source)",
+          "description": "Community-driven Git forge",
+          "url": "https://forgejo.org"
+        }
+      ],
+      "hostnamePatterns": ["github.com", "www.github.com"]
+    },
+    "google": {
+      "companyName": "Google",
+      "alternatives": [
+        {
+          "id": "qwant",
+          "name": "Qwant (🇫🇷 France)",
+          "description": "Privacy-focused search engine",
+          "url": "https://www.qwant.com"
+        },
+        {
+          "id": "duckduckgo",
+          "name": "DuckDuckGo (🇳🇱 Hosted)",
+          "description": "Anonymous search engine",
+          "url": "https://duckduckgo.com"
+        },
+        {
+          "id": "startpage",
+          "name": "Startpage (🇳🇱 Netherlands)",
+          "description": "Private search with Google results",
+          "url": "https://www.startpage.com"
+        },
+        {
+          "id": "seznam",
+          "name": "Seznam (🇨🇿 Czech Republic)",
+          "description": "Popular Czech search engine",
+          "url": "https://www.seznam.cz"
+        },
+        {
+          "id": "mojeek",
+          "name": "Mojeek (🇬🇧 UK)",
+          "description": "Independent UK search engine",
+          "url": "https://www.mojeek.com"
+        },
+        {
+          "id": "metager",
+          "name": "MetaGer (🇩🇪 Germany)",
+          "description": "Meta-search with privacy focus",
+          "url": "https://metager.org"
+        }
+      ],
+      "hostnamePatterns": ["www.google.com", "maps.google.com"]
+    },
+    "gmail": {
+      "companyName": "Gmail",
+      "alternatives": [
+        {
+          "id": "proton",
+          "name": "Proton Mail (🇨🇭 Switzerland)",
+          "description": "Secure email service",
+          "url": "https://proton.me/mail"
+        },
+        {
+          "id": "tutanota",
+          "name": "Tutanota (🇩🇪 Germany)",
+          "description": "Encrypted email provider",
+          "url": "https://tutanota.com"
+        },
+        {
+          "id": "posteo",
+          "name": "Posteo (🇩🇪 Germany)",
+          "description": "Sustainable and secure email",
+          "url": "https://posteo.de"
+        },
+        {
+          "id": "mailbox",
+          "name": "Mailbox.org (🇩🇪 Germany)",
+          "description": "Privacy-focused email",
+          "url": "https://mailbox.org"
+        }
+      ],
+      "hostnamePatterns": ["mail.google.com", "gmail.com"]
+    },
+    "google_analytics": {
+      "companyName": "Google Analytics",
+      "alternatives": [
+        {
+          "id": "matomo",
+          "name": "Matomo (🇪🇺 EU-hosted, Open Source)",
+          "description": "Privacy-friendly analytics",
+          "url": "https://matomo.org"
+        },
+        {
+          "id": "plausible",
+          "name": "Plausible Analytics (🇪🇺 EU)",
+          "description": "Simple and privacy-first",
+          "url": "https://plausible.io"
+        },
+        {
+          "id": "fathom",
+          "name": "Fathom Analytics (🇪🇺 EU)",
+          "description": "Privacy-focused analytics",
+          "url": "https://usefathom.com"
+        },
+        {
+          "id": "goaccess",
+          "name": "GoAccess (Open Source)",
+          "description": "Real-time web log analyzer",
+          "url": "https://goaccess.io"
+        }
+      ],
+      "hostnamePatterns": ["developers.google.com", "tagmanager.google.com"],
+      "urlPatterns": ["/analytics", "/analytics/"]
+    },
+    "google_docs": {
+      "companyName": "Google Docs",
+      "alternatives": [
+        {
+          "id": "onlyoffice",
+          "name": "OnlyOffice (🇪🇺 EU)",
+          "description": "Collaborative office suite",
+          "url": "https://www.onlyoffice.com"
+        },
+        {
+          "id": "cryptpad",
+          "name": "CryptPad (🇫🇷 France)",
+          "description": "Encrypted collaborative editing",
+          "url": "https://cryptpad.fr"
+        },
+        {
+          "id": "collabora",
+          "name": "Collabora Online (🇪🇺 EU)",
+          "description": "Online LibreOffice-based suite",
+          "url": "https://www.collaboraoffice.com/collabora-online"
+        }
+      ],
+      "hostnamePatterns": ["docs.google.com", "docs.googleusercontent.com"]
+    },
+    "google_drive": {
+      "companyName": "Google Drive",
+      "alternatives": [
+        {
+          "id": "nextcloud",
+          "name": "Nextcloud (🇪🇺 EU)",
+          "description": "Self-hosted cloud storage",
+          "url": "https://nextcloud.com"
+        },
+        {
+          "id": "tresorit",
+          "name": "Tresorit (🇨🇭 Switzerland)",
+          "description": "Encrypted cloud storage",
+          "url": "https://tresorit.com"
+        },
+        {
+          "id": "pcloud",
+          "name": "pCloud (🇨🇭 Switzerland)",
+          "description": "Secure cloud storage",
+          "url": "https://www.pcloud.com"
+        },
+        {
+          "id": "sync",
+          "name": "Sync.com (🇨🇦 Canada)",
+          "description": "Privacy-first cloud storage",
+          "url": "https://www.sync.com"
+        }
+      ],
+      "hostnamePatterns": ["drive.google.com", "workspace.google.com"],
+      "urlPatterns": ["/drive", "/drive/"]
+    },
+    "google_maps": {
+      "companyName": "Google Maps",
+      "alternatives": [
+        {
+          "id": "openstreetmap",
+          "name": "OpenStreetMap (🌍 Open Source)",
+          "description": "Community-driven maps",
+          "url": "https://www.openstreetmap.org"
+        },
+        {
+          "id": "osmand",
+          "name": "OsmAnd (🇨🇿 Czech Republic)",
+          "description": "Offline maps and navigation",
+          "url": "https://osmand.net"
+        },
+        {
+          "id": "herewego",
+          "name": "HERE WeGo (🇩🇪 Germany)",
+          "description": "Global navigation service",
+          "url": "https://wego.here.com"
+        },
+        {
+          "id": "mapillary",
+          "name": "Mapillary (🇸🇪 Sweden)",
+          "description": "Street-level imagery platform",
+          "url": "https://www.mapillary.com"
+        }
+      ],
+      "hostnamePatterns": ["maps.google.com"]
+    },
+    "google_play": {
+      "companyName": "Google Play",
+      "alternatives": [
+        {
+          "id": "fdroid",
+          "name": "F-Droid (🌍 Open Source)",
+          "description": "Free and open-source Android apps",
+          "url": "https://f-droid.org"
+        },
+        {
+          "id": "aurora",
+          "name": "Aurora Store (🌍 Open Source)",
+          "description": "Google Play client alternative",
+          "url": "https://auroraoss.com"
+        },
+        {
+          "id": "samsung",
+          "name": "Samsung Galaxy Store (🇰🇷 South Korea)",
+          "description": "Samsung’s app marketplace",
+          "url": "https://galaxystore.samsung.com"
+        }
+      ],
+      "hostnamePatterns": ["play.google.com"]
+    },
+    "google_chrome": {
+      "companyName": "Google Chrome",
+      "alternatives": [
+        {
+          "id": "vivaldi",
+          "name": "Vivaldi Browser (🇳🇴 Norway)",
+          "description": "Free and open-source Android apps",
+          "url": "https://vivaldi.com"
+        },
+        {
+          "id": "firefox",
+          "name": "Mozilla Firefox",
+          "description": "Google Play client alternative",
+          "url": "https://firefox.comm"
+        }
+      ],
+      "hostnamePatterns": ["google.com", "www.google.com"],
+      "urlPatterns": ["/chrome", "/chrome/"]
+    },
+    "heroku": {
+      "companyName": "Heroku",
+      "alternatives": [
+        {
+          "id": "scalingo",
+          "name": "Scalingo (🇫🇷 France)",
+          "description": "European PaaS provider",
+          "url": "https://scalingo.com"
+        },
+        {
+          "id": "platform",
+          "name": "Platform.sh (🇫🇷 France)",
+          "description": "Cloud hosting and automation",
+          "url": "https://platform.sh"
+        }
+      ],
+      "hostnamePatterns": ["heroku.com", "www.heroku.com"]
+    },
+    "instagram": {
+      "companyName": "Instagram",
+      "alternatives": [
+        {
+          "id": "pixelfed",
+          "name": "Pixelfed (🌍 Open Source)",
+          "description": "Decentralized photo sharing",
+          "url": "https://pixelfed.org"
+        }
+      ],
+      "hostnamePatterns": ["instagram.com", "www.instagram.com"]
+    },
+    "linkedin": {
+      "companyName": "LinkedIn",
+      "alternatives": [
+        {
+          "id": "xing",
+          "name": "Xing (🇩🇪 Germany)",
+          "description": "Decentralized photo sharing",
+          "url": "https://pixelfed.org"
+        }
+      ],
+      "hostnamePatterns": ["linkedin.com", "www.linkedin.com"]
+    },
+    "medium": {
+      "companyName": "Medium",
+      "alternatives": [
+        {
+          "id": "ghost",
+          "name": "Ghost (🇬🇧 UK)",
+          "description": "Open source publishing platform",
+          "url": "https://ghost.org"
+        }
+      ],
+      "hostnamePatterns": ["medium.com", "www.medium.com"]
+    },
+    "microsoft": {
+      "companyName": "Microsoft",
+      "alternatives": [
+        {
+          "id": "nextcloud",
+          "name": "Nextcloud (🇪🇺 EU)",
+          "description": "Self-hosted collaboration and cloud",
+          "url": "https://nextcloud.com"
+        },
+        {
+          "id": "onlyoffice",
+          "name": "OnlyOffice (🇱🇻 Latvia)",
+          "description": "Open source office suite",
+          "url": "https://www.onlyoffice.com"
+        },
+        {
+          "id": "zimbra",
+          "name": "Zimbra (Open Source)",
+          "description": "Collaborative software suite",
+          "url": "https://www.zimbra.com"
+        }
+      ],
+      "hostnamePatterns": ["www.microsoft.com", "microsoft.com", "office.microsoft.com"]
+    },
+    "microsoft_teams": {
+      "companyName": "Microsoft Teams",
+      "alternatives": [
+        {
+          "id": "jitsi",
+          "name": "Jitsi Meet (🇪🇺 EU)",
+          "description": "Open source video conferencing",
+          "url": "https://meet.jit.si"
+        },
+        {
+          "id": "nextcloud",
+          "name": "Nextcloud Talk (🇪🇺 EU)",
+          "description": "Secure video calls and chat",
+          "url": "https://nextcloud.com/talk"
+        },
+        {
+          "id": "element",
+          "name": "Element (🇪🇺 EU)",
+          "description": "Encrypted collaboration app",
+          "url": "https://element.io"
+        }
+      ],
+      "hostnamePatterns": ["teams.microsoft.com", "microsoft-teams.com", "microsoft.com", "www.microsoft.com"],
+      "urlPatterns": ["/microsoft-teams"]
+    },
+    "netflix": {
+      "companyName": "Netflix",
+      "alternatives": [
+        {
+          "id": "mubi",
+          "name": "MUBI (🇬🇧 UK)",
+          "description": "Curated film streaming service",
+          "url": "https://mubi.com"
+        },
+        {
+          "id": "filmin",
+          "name": "Filmin (🇪🇸 Spain)",
+          "description": "Spanish and European films",
+          "url": "https://www.filmin.es"
+        }
+      ]
+    },
+    "netlify": {
+      "companyName": "Netlify",
+      "alternatives": [
+        {
+          "id": "render",
+          "name": "Render (🇫🇷 EU region)",
+          "description": "Web app hosting with EU options",
+          "url": "https://render.com"
+        },
+        {
+          "id": "clevercloud",
+          "name": "Clever Cloud (🇫🇷 France)",
+          "description": "Spanish and European films",
+          "url": "https://www.clever-cloud.com"
+        }
+      ],
+      "hostnamePatterns": ["netlify.app", "netlify.com", "www.netlify.com"]
+    },"openai": {
+  "companyName": "OpenAI",
+  "alternatives": [
+    {
+      "id": "alephalpha",
+      "name": "Aleph Alpha (🇩🇪 Germany)",
+      "description": "German foundation model provider",
+      "url": "https://www.alephalpha.com"
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral (🇫🇷 France)",
+      "description": "Open-weight language models",
+      "url": "https://www.mistral.ai"
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face (🇫🇷 France)",
+      "description": "Open-source AI models platform",
+      "url": "https://huggingface.co"
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere (🇨🇦 Canada)",
+      "description": "Natural language AI APIs",
+      "url": "https://cohere.ai"
+    }
+  ],
+  "hostnamePatterns": ["openai.com", "chat.openai.com", "platform.openai.com"]
+},
+"pinterest": {
+  "companyName": "Pinterest",
+  "alternatives": [
+    {
+      "id": "raindrop",
+      "name": "Raindrop.io (🇪🇪 Estonia)",
+      "url": "https://raindrop.io",
+      "description": "Bookmark manager with visuals"
+    }
+  ],
+  "hostnamePatterns": ["pinterest.com", "www.pinterest.com"]
+},
+"paypal": {
+  "companyName": "PayPal",
+  "alternatives": [
+    {
+      "id": "transferwise",
+      "name": "TransferWise (now Wise) (🇬🇧 UK)",
+      "description": "Low-cost international transfers",
+      "url": "https://wise.com"
+    },
+    {
+      "id": "skrill",
+      "name": "Skrill (🇬🇧 UK)",
+      "description": "Online payments and transfers",
+      "url": "https://www.skrill.com"
+    }
+  ],
+  "hostnamePatterns": ["paypal.com", "www.paypal.com"]
+},
+"paypal_me": {
+  "companyName": "PayPal.Me",
+  "alternatives": [
+    {
+      "id": "iban",
+      "name": "Bank transfers via IBAN (🇪🇺 EU)",
+      "description": "Standardized European bank transfers",
+      "url": "https://en.wikipedia.org/wiki/International_Bank_Account_Number"
+    },
+    {
+      "id": "sepa",
+      "name": "SEPA payments (🇪🇺 EU)",
+      "description": "European payments system",
+      "url": "https://www.ecb.europa.eu/paym/integration/retail/sepa/html/index.en.html"
+    }
+  ],
+  "hostnamePatterns": ["paypal.com", "www.paypal.com", "paypal.me", "www.paypal.me"],
+  "urlPatterns": ["/paypalme", "/paypalme/"]
+  
+},
+"paypal_credit": {
+  "companyName": "PayPal Credit",
+  "alternatives": [
+    {
+      "id": "klarna",
+      "name": "Klarna (🇸🇪 Sweden)",
+      "description": "Buy now pay later and credit",
+      "url": "https://www.klarna.com"
+    },
+    {
+      "id": "ratepay",
+      "name": "RatePay (🇩🇪 Germany)",
+      "description": "Payment installment provider",
+      "url": "https://www.ratepay.com"
+    }
+  ],
+  "hostnamePatterns": ["paypal.com", "www.paypal.com"],
+  "urlPatterns": ["/paypal-credit", "/paypal-credit/"]
+},
+"paypal_braintree": {
+  "companyName": "PayPal Braintree",
+  "alternatives": [
+    {
+      "id": "adyen",
+      "name": "Adyen (🇳🇱 Netherlands)",
+      "description": "European payment platform",
+      "url": "https://www.adyen.com"
+    },
+    {
+      "id": "mollie",
+      "name": "Mollie (🇳🇱 Netherlands)",
+      "description": "Payment gateway",
+      "url": "https://www.mollie.com"
+    }
+  ],
+  "hostnamePatterns": ["paypal.com", "www.paypal.com"],
+  "urlPatterns": ["/enterprise", "/enterprise/", "/braintree", "/braintree/"]
+},
+"paypal_venmo": {
+  "companyName": "PayPal Venmo",
+  "alternatives": [
+    {
+      "id": "twint",
+      "name": "Twint (🇨🇭 Switzerland)",
+      "description": "Swiss mobile payment app",
+      "url": "https://www.twint.ch"
+    },
+    {
+      "id": "swish",
+      "name": "Swish (🇸🇪 Sweden)",
+      "description": "Swedish mobile payment",
+      "url": "https://www.swish.nu"
+    }
+  ],
+  "hostnamePatterns": ["venmo.com", "www.venmo.com", "id.venmo.com"]
+},
+"pocket": {
+  "companyName": "Pocket",
+  "alternatives": [
+    {
+      "id": "wallabag",
+      "name": "Wallabag (🌍 Open Source)",
+      "description": "Self-hosted read-it-later app",
+      "url": "https://wallabag.org"
+    }
+  ],
+  "hostnamePatterns": ["getpocket.com", "www.getpocket.com"]
+},
+"shopify": {
+  "companyName": "Shopify",
+  "alternatives": [
+    {
+      "id": "prestashop",
+      "name": "PrestaShop (🇫🇷 France)",
+      "description": "Open source e-commerce platform",
+      "url": "https://www.prestashop.com"
+    },
+    {
+      "id": "woocommerce",
+      "name": "WooCommerce (🌍 Open Source)",
+      "description": "WordPress e-commerce plugin",
+      "url": "https://woocommerce.com"
+    },
+    {
+      "id": "magento",
+      "name": "Magento (Open Source)",
+      "description": "Robust e-commerce platform",
+      "url": "https://magento.com"
+    }
+  ],
+  "hostnamePatterns": ["shopify.com", "www.shopify.com"]
+},
+"signal": {
+  "companyName": "Signal",
+  "alternatives": [
+    {
+      "id": "session",
+      "name": "Session (🌍 Open Source)",
+      "description": "Anonymous messaging",
+      "url": "https://getsession.org"
+    },
+    {
+      "id": "element",
+      "name": "Element (🇪🇺 EU-hosted, open source)",
+      "description": "Secure chat on Matrix network",
+      "url": "https://element.io"
+    }
+  ],
+  "hostnamePatterns": ["signal.org", "www.signal.org"]
+},
+"slack": {
+  "companyName": "Slack",
+  "alternatives": [
+    {
+      "id": "rocketchat",
+      "name": "Rocket.Chat (🇧🇷 Brazil)",
+      "description": "Open source communication platform",
+      "url": "https://rocket.chat"
+    },
+    {
+      "id": "element",
+      "name": "Element (🇪🇺 EU)",
+      "description": "Secure collaboration app",
+      "url": "https://element.io"
+    }
+  ],
+  "hostnamePatterns": ["slack.com", "www.slack.com"]
+},
+"spotify": {
+  "companyName": "Spotify",
+  "alternatives": [
+    {
+      "id": "deezer",
+      "name": "Deezer (🇫🇷 France)",
+      "description": "European music streaming",
+      "url": "https://www.deezer.com"
+    },
+    {
+      "id": "qobuz",
+      "name": "Qobuz (🇫🇷 France)",
+      "description": "High-resolution music streaming",
+      "url": "https://www.qobuz.com"
+    },
+    {
+      "id": "jamendo",
+      "name": "Jamendo (🇫🇷 France, Open Source)",
+      "description": "Independent artists platform",
+      "url": "https://www.jamendo.com"
+    }
+  ],
+  "hostnamePatterns": ["spotify.com", "www.spotify.com", "open.spotify.com"]
+},
+"steam": {
+  "companyName": "Steam",
+  "alternatives": [
+    {
+      "id": "gog",
+      "name": "GOG.com (🇵🇱 Poland)",
+      "description": "DRM-free game store",
+      "url": "https://www.gog.com"
+    }
+  ],
+  "hostnamePatterns": ["store.steampowered.com", "steampowered.com"]
+},
+"stripe": {
+  "companyName": "Stripe",
+  "alternatives": [
+    {
+      "id": "mollie",
+      "name": "Mollie (🇳🇱 Netherlands)",
+      "description": "European payment gateway",
+      "url": "https://www.mollie.com"
+    },
+    {
+      "id": "adyen",
+      "name": "Adyen (🇳🇱 Netherlands)",
+      "description": "Global payments platform",
+      "url": "https://www.adyen.com"
+    },
+    {
+      "id": "payplug",
+      "name": "PayPlug (🇫🇷 France)",
+      "description": "European payment solution",
+      "url": "https://www.payplug.com"
+    }
+  ],
+  "hostnamePatterns": ["stripe.com", "www.stripe.com", "checkout.stripe.com"]
+},
+"survey_monkey": {
+  "companyName": "SurveyMonkey",
+  "alternatives": [
+    {
+      "id": "limesurvey",
+      "name": "LimeSurvey (🇩🇪 Germany, Open Source)",
+      "description": "Open source survey tool",
+      "url": "https://www.limesurvey.org"
+    },
+    {
+      "id": "framaforms",
+      "name": "Framaforms (🇫🇷 France, Open Source)",
+      "description": "Free and privacy-friendly forms",
+      "url": "https://framaforms.org"
+    }
+  ],
+  "hostnamePatterns": ["surveymonkey.com", "www.surveymonkey.com"]
+},
+"telegram": {
+  "companyName": "Telegram",
+  "alternatives": [
+    {
+      "id": "threema",
+      "name": "Threema (🇨🇭 Switzerland)",
+      "description": "Privacy-first messenger",
+      "url": "https://threema.ch"
+    },
+    {
+      "id": "session",
+      "name": "Session (🌍 Decentralized)",
+      "description": "Anonymous messenger",
+      "url": "https://getsession.org"
+    }
+  ],
+  "hostnamePatterns": ["telegram.org", "www.telegram.org"]
+},
+"twitter": {
+  "companyName": "Twitter",
+  "alternatives": [
+    {
+      "id": "mastodon",
+      "name": "Mastodon (🇪🇺 EU, Open Source)",
+      "description": "Decentralized microblogging",
+      "url": "https://joinmastodon.org"
+    }
+  ],
+  "hostnamePatterns": ["twitter.com", "www.twitter.com", "mobile.twitter.com", "x.com"]
+},
+"tumblr": {
+  "companyName": "Tumblr",
+  "alternatives": [
+    {
+      "id": "writefreely",
+      "name": "WriteFreely (🌍 Open Source)",
+      "description": "Minimalist blogging platform",
+      "url": "https://writefreely.org"
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost (🇬🇧 UK)",
+      "description": "Open source blogging software",
+      "url": "https://ghost.org"
+    }
+  ],
+  "hostnamePatterns": ["tumblr.com", "www.tumblr.com"]
+},
+"twitch": {
+  "companyName": "Twitch",
+  "alternatives": [
+    {
+      "id": "peertube",
+      "name": "PeerTube (🌍 Open Source, EU hosted)",
+      "description": "Decentralized video streaming",
+      "url": "https://joinpeertube.org"
+    }
+  ],
+  "hostnamePatterns": ["twitch.tv", "www.twitch.tv"]
+},
+"uber": {
+  "companyName": "Uber",
+  "alternatives": [
+    {
+      "id": "blablacar",
+      "name": "BlaBlaCar (🇫🇷 France)",
+      "description": "Long-distance carpooling",
+      "url": "https://www.blablacar.com"
+    },
+    {
+      "id": "bolt",
+      "name": "Bolt (🇪🇪 Estonia)",
+      "description": "Ride-hailing service",
+      "url": "https://bolt.eu"
+    },
+    {
+      "id": "freenow",
+      "name": "Free Now (🇩🇪 Germany)",
+      "description": "Taxi hailing app",
+      "url": "https://www.free-now.com"
+    }
+  ],
+  "hostnamePatterns": ["uber.com", "www.uber.com"]
+},
+"verizon": {
+  "companyName": "Verizon",
+  "alternatives": [
+    {
+      "id": "telekom",
+      "name": "Deutsche Telekom (🇩🇪 Germany)",
+      "description": "Major European telecom",
+      "url": "https://www.telekom.com"
+    },
+    {
+      "id": "orange",
+      "name": "Orange (🇫🇷 France)",
+      "description": "European telecom operator",
+      "url": "https://www.orange.com"
+    }
+  ],
+  "hostnamePatterns": ["verizon.com", "www.verizon.com"]
+},
+"whatsapp": {
+  "companyName": "WhatsApp",
+  "alternatives": [
+    {
+      "id": "threema",
+      "name": "Threema (🇨🇭 Switzerland)",
+      "description": "Privacy-first messenger",
+      "url": "https://threema.ch"
+    },
+    {
+      "id": "element",
+      "name": "Element (🇪🇺 EU)",
+      "description": "Encrypted collaboration app",
+      "url": "https://element.io"
+    }
+  ],
+  "hostnamePatterns": ["whatsapp.com", "www.whatsapp.com", "web.whatsapp.com"]
+},
+"wordpress": {
+  "companyName": "WordPress.com",
+  "alternatives": [
+    {
+      "id": "jekyll",
+      "name": "Jekyll (🌍 Open Source)",
+      "description": "Static site generator",
+      "url": "https://jekyllrb.com"
+    }
+  ],
+  "hostnamePatterns": ["wordpress.com", "www.wordpress.com"]
+},
+
+"youtube": {
+  "companyName": "YouTube",
+  "alternatives": [
+    {
+      "id": "peertube",
+      "name": "PeerTube (🌍 Open Source)",
+      "description": "Decentralized video hosting",
+      "url": "https://joinpeertube.org"
+    }
+  ],
+  "hostnamePatterns": ["youtube.com", "www.youtube.com", "m.youtube.com"]
+},
+    "yelp": {
+      "companyName": "Yelp",
+      "alternatives": [
+         { 
+          "id": "trustedshops",
+          "name": "Trusted Shops (🇩🇪 Germany)",
+          "description": "EU-based review platform",
+          "url": "https://www.trustedshops.com"
+        }
+      ],
+      "hostnamePatterns": ["www.yelp.com", "yelp.com"]
+    },
+   "zoom": {
+      "companyName": "Zoom",
+      "alternatives": [
+        {
+          "id": "jitsi",
+          "name": "Jitsi Meet (🇪🇺 EU)", 
+          "description": "Open source video conferencing",
+          "url": "https://meet.jit.si"
+        },
+
+       {
+        "id": "nextcloudtalk",
+          "name": "Nextcloud Talk (🇪🇺 EU)",
+          "description": "Secure video calls and chat",
+          "url": "https://nextcloud.com/talk"
+        }
+      ],
+      "hostnamePatterns": ["www.zoom.com", "zoom.com", "zoom.us", "www.zoom.us"]
+    }
+  }   
+  }
