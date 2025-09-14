@@ -1,0 +1,978 @@
+{
+  "ui": {
+    "heading": "Alternativas globales a ",
+    "button": "Cerrar"
+  },
+  "brands": {
+    "adobe": {
+      "companyName": "Adobe",
+      "alternatives": [
+        {
+          "id": "affinity",
+          "name": "Affinity (🇬🇧 Reino Unido)",
+          "description": "Aplicaciones profesionales de foto y diseño"
+        },
+        {
+          "id": "photopea",
+          "name": "Photopea (🇨🇿 República Checa)",
+          "description": "Alternativa a Photoshop en el navegador"
+        },
+        {
+          "id": "krita",
+          "name": "Krita (🌍 Código abierto)",
+          "description": "Pintura digital de código abierto"
+        },
+        {
+          "id": "scribus",
+          "name": "Scribus (🌍 Código abierto)",
+          "description": "Software de autoedición"
+        }
+      ]
+    },
+    "apple": {
+      "companyName": "Apple",
+      "alternatives": [
+        {
+          "id": "fairphone",
+          "name": "Fairphone (🇳🇱 Países Bajos)",
+          "description": "Alternativa sostenible al smartphone"
+        },
+        {
+          "id": "shiftphone",
+          "name": "Shiftphone (🇩🇪 Alemania)",
+          "description": "Smartphones modulares y reparables"
+        },
+        {
+          "id": "gigaset",
+          "name": "Gigaset (🇩🇪 Alemania)",
+          "description": "Smartphones enfocados en privacidad y calidad"
+        }
+      ]
+    },
+    "airbnb": {
+      "companyName": "Airbnb",
+      "alternatives": [
+        {
+          "id": "fairbnb",
+          "name": "Fairbnb (🇪🇺 UE)",
+          "description": "Alquileres vacacionales éticos"
+        },
+        {
+          "id": "gitesdefrance",
+          "name": "Gîtes de France (🇫🇷 Francia)",
+          "description": "Estancias rurales en Francia"
+        },
+        {
+          "id": "9flats",
+          "name": "9flats (🇩🇪 Alemania)",
+          "description": "Alquileres a corto plazo en Europa"
+        }
+      ]
+    },
+    "amazon": {
+      "companyName": "Amazon",
+      "alternatives": [
+        {
+          "id": "bol",
+          "name": "Bol.com (🇳🇱 Países Bajos)",
+          "description": "Marketplace generalista en línea"
+        },
+        {
+          "id": "fnac",
+          "name": "Fnac (🇫🇷 Francia)",
+          "description": "Distribuidor de electrónica y medios"
+        },
+        {
+          "id": "alza",
+          "name": "Alza (🇨🇿 República Checa)",
+          "description": "Venta en línea de electrónica"
+        },
+        {
+          "id": "cdiscount",
+          "name": "Cdiscount (🇫🇷 Francia)",
+          "description": "Plataforma de comercio electrónico francesa"
+        },
+        {
+          "id": "otto",
+          "name": "Otto Group (🇩🇪 Alemania)",
+          "description": "Grupo alemán de comercio y ventas en línea"
+        },
+        {
+          "id": "manomano",
+          "name": "ManoMano (🇫🇷 Francia)",
+          "description": "Marketplace para bricolaje y jardinería"
+        }
+      ]
+    },
+    "amazon_s3": {
+      "companyName": "Amazon S3",
+      "alternatives": [
+        {
+          "id": "scaleway",
+          "name": "Scaleway Object Storage (🇫🇷 Francia)",
+          "description": "Almacenamiento de objetos en la nube europea"
+        },
+        {
+          "id": "exoscale",
+          "name": "Exoscale Object Storage (🇨🇭 Suiza)",
+          "description": "Almacenamiento de objetos en la nube suiza"
+        },
+        {
+          "id": "hetzner",
+          "name": "Hetzner Object Storage (🇩🇪 Alemania)",
+          "description": "Almacenamiento en la nube alemana asequible"
+        },
+        {
+          "id": "fuga",
+          "name": "Fuga Cloud Object Store (🇳🇱 Países Bajos)",
+          "description": "Proveedor de almacenamiento en la nube neerlandés"
+        },
+        {
+          "id": "contabo",
+          "name": "Contabo Object Storage (🇩🇪 Alemania)",
+          "description": "Servicios de almacenamiento en la nube alemana"
+        }
+      ]
+    },
+    "canva": {
+      "companyName": "Canva",
+      "alternatives": [
+        {
+          "id": "vectr",
+          "name": "Vectr (🌍 Libre y código abierto)",
+          "description": "Diseño vectorial simple y gratuito"
+        },
+        {
+          "id": "gravit",
+          "name": "Gravit Designer (🇦🇹 Austria)",
+          "description": "Herramienta de diseño multiplataforma"
+        }
+      ]
+    },
+    "cloudflare": {
+      "companyName": "Cloudflare",
+      "alternatives": [
+        {
+          "id": "infomaniak",
+          "name": "Infomaniak (🇨🇭 Suiza)",
+          "description": "Alojamiento suizo y servicios CDN"
+        },
+        {
+          "id": "ovhcloud",
+          "name": "OVHcloud (🇫🇷 Francia)",
+          "description": "Proveedor de infraestructura en la nube europea"
+        },
+        {
+          "id": "hetzner",
+          "name": "Hetzner (🇩🇪 Alemania)",
+          "description": "Servidores dedicados y en la nube"
+        },
+        {
+          "id": "bunny",
+          "name": "Bunny.net (🇸🇮 Eslovenia)",
+          "description": "CDN y almacenamiento perimetral enfocados en privacidad"
+        }
+      ]
+    },
+    "coursera": {
+      "companyName": "Coursera",
+      "alternatives": [
+        {
+          "id": "futurelearn",
+          "name": "FutureLearn (🇬🇧 Reino Unido)",
+          "description": "Cursos en línea de universidades británicas"
+        },
+        {
+          "id": "iversity",
+          "name": "iversity (🇩🇪 Alemania)",
+          "description": "Plataforma europea de aprendizaje en línea"
+        }
+      ]
+    },
+    "digitalocean": {
+      "companyName": "DigitalOcean",
+      "alternatives": [
+        {
+          "id": "hetzner",
+          "name": "Hetzner Cloud (🇩🇪 Alemania)",
+          "description": "Infraestructura en la nube asequible"
+        },
+        {
+          "id": "scaleway",
+          "name": "Scaleway (🇫🇷 Francia)",
+          "description": "Servicios en la nube enfocados en privacidad"
+        }
+      ]
+    },
+    "dropbox": {
+      "companyName": "Dropbox",
+      "alternatives": [
+        {
+          "id": "nextcloud",
+          "name": "Nextcloud (🇪🇺 UE)",
+          "description": "Sincronización y uso compartido de archivos autoalojados"
+        },
+        {
+          "id": "owncloud",
+          "name": "ownCloud (🇩🇪 Alemania)",
+          "description": "Plataforma de intercambio de archivos de código abierto"
+        }
+      ]
+    },
+    "eventbrite": {
+      "companyName": "Eventbrite",
+      "alternatives": [
+        {
+          "id": "pretix",
+          "name": "Pretix (🇩🇪 Alemania)",
+          "description": "Venta de entradas para eventos de código abierto"
+        },
+        {
+          "id": "tickettailor",
+          "name": "TicketTailor (🇬🇧 Reino Unido)",
+          "description": "Sistema de venta de entradas asequible para eventos"
+        }
+      ]
+    },
+    "figma": {
+      "companyName": "Figma",
+      "alternatives": [
+        {
+          "id": "penpot",
+          "name": "Penpot (🇪🇸 España)",
+          "description": "Herramienta de diseño y prototipado de código abierto"
+        },
+        {
+          "id": "akira",
+          "name": "Akira (🇪🇺 UE, Código abierto)",
+          "description": "Herramienta nativa de Linux para diseño UI/UX"
+        }
+      ]
+    },
+    "facebook": {
+      "companyName": "Facebook",
+      "alternatives": [
+        {
+          "id": "mastodon",
+          "name": "Mastodon (🌍 Descentralizado, servidores en la UE)",
+          "description": "Red social descentralizada"
+        },
+        {
+          "id": "diaspora",
+          "name": "Diaspora* (🌍 Descentralizado)",
+          "description": "Red social enfocada en la privacidad"
+        },
+        {
+          "id": "friendica",
+          "name": "Friendica (Descentralizado)",
+          "description": "Plataforma de red social distribuida"
+        },
+        {
+          "id": "hubzilla",
+          "name": "Hubzilla (Descentralizado)",
+          "description": "Identidad y comunicaciones descentralizadas"
+        }
+      ]
+    },
+"github": {
+  "companyName": "GitHub",
+  "alternatives": [
+    {
+      "id": "codeberg",
+      "name": "Codeberg (🇩🇪 Alemania)",
+      "description": "Alojamiento Git de código abierto"
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab (🇳🇱 Alojado en la UE)",
+      "description": "Plataforma DevOps y alojamiento Git"
+    },
+    {
+      "id": "gitea",
+      "name": "Gitea (Autoalojado)",
+      "description": "Servicio Git ligero autoalojado"
+    },
+    {
+      "id": "forgejo",
+      "name": "Forgejo (🇪🇺 UE, Código abierto)",
+      "description": "Forja Git comunitaria"
+    }
+  ]
+},
+"google": {
+  "companyName": "Google",
+  "alternatives": [
+    {
+      "id": "qwant",
+      "name": "Qwant (🇫🇷 Francia)",
+      "description": "Motor de búsqueda centrado en la privacidad"
+    },
+    {
+      "id": "duckduckgo",
+      "name": "DuckDuckGo (🇳🇱 Alojado)",
+      "description": "Motor de búsqueda anónimo"
+    },
+    {
+      "id": "startpage",
+      "name": "Startpage (🇳🇱 Países Bajos)",
+      "description": "Búsqueda privada con resultados de Google"
+    },
+    {
+      "id": "seznam",
+      "name": "Seznam (🇨🇿 República Checa)",
+      "description": "Motor de búsqueda checo popular"
+    },
+    {
+      "id": "mojeek",
+      "name": "Mojeek (🇬🇧 Reino Unido)",
+      "description": "Motor de búsqueda independiente británico"
+    },
+    {
+      "id": "metager",
+      "name": "MetaGer (🇩🇪 Alemania)",
+      "description": "Metabuscador centrado en la privacidad"
+    }
+  ]
+},
+"gmail": {
+  "companyName": "Gmail",
+  "alternatives": [
+    {
+      "id": "proton",
+      "name": "Proton Mail (🇨🇭 Suiza)",
+      "description": "Servicio de correo electrónico seguro"
+    },
+    {
+      "id": "tutanota",
+      "name": "Tutanota (🇩🇪 Alemania)",
+      "description": "Proveedor de correo electrónico cifrado"
+    },
+    {
+      "id": "posteo",
+      "name": "Posteo (🇩🇪 Alemania)",
+      "description": "Correo electrónico sostenible y seguro"
+    },
+    {
+      "id": "mailbox",
+      "name": "Mailbox.org (🇩🇪 Alemania)",
+      "description": "Correo electrónico centrado en la privacidad"
+    }
+  ]
+},
+"google_analytics": {
+  "companyName": "Google Analytics",
+  "alternatives": [
+    {
+      "id": "matomo",
+      "name": "Matomo (🇪🇺 UE, Código abierto)",
+      "description": "Analítica respetuosa con la privacidad"
+    },
+    {
+      "id": "plausible",
+      "name": "Plausible Analytics (🇪🇺 UE)",
+      "description": "Simple y orientada a la privacidad"
+    },
+    {
+      "id": "fathom",
+      "name": "Fathom Analytics (🇪🇺 UE)",
+      "description": "Analítica centrada en la privacidad"
+    },
+    {
+      "id": "goaccess",
+      "name": "GoAccess (Código abierto)",
+      "description": "Analizador de registros web en tiempo real"
+    }
+  ]
+},
+"google_docs": {
+  "companyName": "Google Docs",
+  "alternatives": [
+    {
+      "id": "onlyoffice",
+      "name": "OnlyOffice (🇪🇺 UE)",
+      "description": "Suite ofimática colaborativa"
+    },
+    {
+      "id": "cryptpad",
+      "name": "CryptPad (🇫🇷 Francia)",
+      "description": "Edición colaborativa cifrada"
+    },
+    {
+      "id": "collabora",
+      "name": "Collabora Online (🇪🇺 UE)",
+      "description": "Suite en línea basada en LibreOffice"
+    }
+  ]
+},
+"google_drive": {
+  "companyName": "Google Drive",
+  "alternatives": [
+    {
+      "id": "nextcloud",
+      "name": "Nextcloud (🇪🇺 UE)",
+      "description": "Almacenamiento en la nube autoalojado"
+    },
+    {
+      "id": "tresorit",
+      "name": "Tresorit (🇨🇭 Suiza)",
+      "description": "Almacenamiento en la nube cifrado"
+    },
+    {
+      "id": "pcloud",
+      "name": "pCloud (🇨🇭 Suiza)",
+      "description": "Almacenamiento en la nube seguro"
+    },
+    {
+      "id": "sync",
+      "name": "Sync.com (🇨🇦 Canadá)",
+      "description": "Almacenamiento en la nube centrado en la privacidad"
+    }
+  ]
+},
+"google_maps": {
+  "companyName": "Google Maps",
+  "alternatives": [
+    {
+      "id": "openstreetmap",
+      "name": "OpenStreetMap (🌍 Código abierto)",
+      "description": "Mapas comunitarios"
+    },
+    {
+      "id": "osmand",
+      "name": "OsmAnd (🇨🇿 República Checa)",
+      "description": "Mapas y navegación sin conexión"
+    },
+    {
+      "id": "herewego",
+      "name": "HERE WeGo (🇩🇪 Alemania)",
+      "description": "Servicio de navegación global"
+    },
+    {
+      "id": "mapillary",
+      "name": "Mapillary (🇸🇪 Suecia)",
+      "description": "Plataforma de imágenes a nivel de calle"
+    }
+  ]
+},
+"google_play": {
+  "companyName": "Google Play",
+  "alternatives": [
+    {
+      "id": "fdroid",
+      "name": "F-Droid (🌍 Código abierto)",
+      "description": "Aplicaciones Android libres y gratuitas"
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora Store (🌍 Código abierto)",
+      "description": "Cliente alternativo para Google Play"
+    },
+    {
+      "id": "samsung",
+      "name": "Samsung Galaxy Store (🇰🇷 Corea del Sur)",
+      "description": "Mercado de aplicaciones de Samsung"
+    }
+  ]
+},
+"google_chrome": {
+  "companyName": "Google Chrome",
+  "alternatives": [
+    {
+      "id": "vivaldi",
+      "name": "Navegador Vivaldi (🇳🇴 Noruega)",
+      "description": "Navegador gratuito y de código abierto"
+    },
+    {
+      "id": "firefox",
+      "name": "Mozilla Firefox",
+      "description": "Navegador libre y respetuoso con la privacidad"
+    }
+  ]
+},
+"heroku": {
+  "companyName": "Heroku",
+  "alternatives": [
+    {
+      "id": "scalingo",
+      "name": "Scalingo (🇫🇷 Francia)",
+      "description": "Proveedor PaaS europeo"
+    },
+    {
+      "id": "platform",
+      "name": "Platform.sh (🇫🇷 Francia)",
+      "description": "Alojamiento en la nube y automatización"
+    }
+  ]
+},
+"instagram": {
+  "companyName": "Instagram",
+  "alternatives": [
+    {
+      "id": "pixelfed",
+      "name": "Pixelfed (🌍 Código abierto)",
+      "description": "Compartir fotos descentralizado"
+    }
+  ]
+},
+"linkedin": {
+  "companyName": "LinkedIn",
+  "alternatives": [
+    {
+      "id": "xing",
+      "name": "Xing (🇩🇪 Alemania)",
+      "description": "Red social profesional alternativa"
+    }
+  ]
+},
+"medium": {
+  "companyName": "Medium",
+  "alternatives": [
+    {
+      "id": "ghost",
+      "name": "Ghost (🇬🇧 Reino Unido)",
+      "description": "Plataforma de publicación de código abierto"
+    }
+  ]
+},
+"microsoft": {
+  "companyName": "Microsoft",
+  "alternatives": [
+    {
+      "id": "nextcloud",
+      "name": "Nextcloud (🇪🇺 UE)",
+      "description": "Colaboración y nube autoalojadas"
+    },
+    {
+      "id": "onlyoffice",
+      "name": "OnlyOffice (🇱🇻 Letonia)",
+      "description": "Suite ofimática de código abierto"
+    },
+    {
+      "id": "zimbra",
+      "name": "Zimbra (Código abierto)",
+      "description": "Suite de software colaborativo"
+    }
+  ]
+},
+"microsoft_teams": {
+  "companyName": "Microsoft Teams",
+  "alternatives": [
+    {
+      "id": "jitsi",
+      "name": "Jitsi Meet (🇪🇺 UE)",
+      "description": "Videoconferencia de código abierto"
+    },
+    {
+      "id": "nextcloud",
+      "name": "Nextcloud Talk (🇪🇺 UE)",
+      "description": "Llamadas de video y chat seguros"
+    },
+    {
+      "id": "element",
+      "name": "Element (🇪🇺 UE)",
+      "description": "Aplicación de colaboración cifrada"
+    }
+  ]
+},
+"netflix": {
+  "companyName": "Netflix",
+  "alternatives": [
+    {
+      "id": "mubi",
+      "name": "MUBI (🇬🇧 Reino Unido)",
+      "description": "Servicio de streaming de películas seleccionadas"
+    },
+    {
+      "id": "filmin",
+      "name": "Filmin (🇪🇸 España)",
+      "description": "Cine español y europeo"
+    }
+  ]
+},
+"netlify": {
+  "companyName": "Netlify",
+  "alternatives": [
+    {
+      "id": "render",
+      "name": "Render (🇫🇷 Región UE)",
+      "description": "Alojamiento de aplicaciones web con opciones en la UE"
+    },
+    {
+      "id": "clevercloud",
+      "name": "Clever Cloud (🇫🇷 Francia)",
+      "description": "Alojamiento en la nube europeo"
+    }
+  ]
+},
+"openai": {
+  "companyName": "OpenAI",
+  "alternatives": [
+    {
+      "id": "alephalpha",
+      "name": "Aleph Alpha (🇩🇪 Alemania)",
+      "description": "Proveedor alemán de modelos fundacionales"
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral (🇫🇷 Francia)",
+      "description": "Modelos de lenguaje con pesos abiertos"
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face (🇫🇷 Francia)",
+      "description": "Plataforma de modelos de IA de código abierto"
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere (🇨🇦 Canadá)",
+      "description": "API de IA para lenguaje natural"
+    }
+  ]
+},
+"pinterest": {
+  "companyName": "Pinterest",
+  "alternatives": [
+    {
+      "id": "raindrop",
+      "name": "Raindrop.io (🇪🇪 Estonia)",
+      "description": "Gestor de marcadores con visuales"
+    }
+  ]
+},
+"paypal": {
+  "companyName": "PayPal",
+  "alternatives": [
+    {
+      "id": "transferwise",
+      "name": "TransferWise (ahora Wise) (🇬🇧 Reino Unido)",
+      "description": "Transferencias internacionales de bajo costo"
+    },
+    {
+      "id": "skrill",
+      "name": "Skrill (🇬🇧 Reino Unido)",
+      "description": "Pagos y transferencias en línea"
+    }
+  ]
+},
+"paypal_me": {
+  "companyName": "PayPal.Me",
+  "alternatives": [
+    {
+      "id": "iban",
+      "name": "Transferencias bancarias vía IBAN (🇪🇺 UE)",
+      "description": "Transferencias bancarias europeas estandarizadas"
+    },
+    {
+      "id": "sepa",
+      "name": "Pagos SEPA (🇪🇺 UE)",
+      "description": "Sistema europeo de pagos"
+    }
+  ]
+},
+"paypal_credit": {
+  "companyName": "PayPal Credit",
+  "alternatives": [
+    {
+      "id": "klarna",
+      "name": "Klarna (🇸🇪 Suecia)",
+      "description": "Compra ahora, paga después y crédito"
+    },
+    {
+      "id": "ratepay",
+      "name": "RatePay (🇩🇪 Alemania)",
+      "description": "Proveedor de pagos a plazos"
+    }
+  ]
+},
+"paypal_braintree": {
+  "companyName": "PayPal Braintree",
+  "alternatives": [
+    {
+      "id": "adyen",
+      "name": "Adyen (🇳🇱 Países Bajos)",
+      "description": "Plataforma de pagos europea"
+    },
+    {
+      "id": "mollie",
+      "name": "Mollie (🇳🇱 Países Bajos)",
+      "description": "Pasarela de pagos"
+    }
+  ]
+},
+"paypal_venmo": {
+  "companyName": "PayPal Venmo",
+  "alternatives": [
+    {
+      "id": "twint",
+      "name": "Twint (🇨🇭 Suiza)",
+      "description": "Aplicación suiza de pagos móviles"
+    },
+    {
+      "id": "swish",
+      "name": "Swish (🇸🇪 Suecia)",
+      "description": "Pago móvil sueco"
+    }
+  ]
+},
+"pocket": {
+  "companyName": "Pocket",
+  "alternatives": [
+    {
+      "id": "wallabag",
+      "name": "Wallabag (🌍 Código abierto)",
+      "description": "Aplicación autoalojada para leer después"
+    }
+  ]
+},
+"shopify": {
+  "companyName": "Shopify",
+  "alternatives": [
+    {
+      "id": "prestashop",
+      "name": "PrestaShop (🇫🇷 Francia)",
+      "description": "Plataforma de comercio electrónico de código abierto"
+    },
+    {
+      "id": "woocommerce",
+      "name": "WooCommerce (🌍 Código abierto)",
+      "description": "Extensión de comercio electrónico para WordPress"
+    },
+    {
+      "id": "magento",
+      "name": "Magento (Código abierto)",
+      "description": "Plataforma de comercio electrónico robusta"
+    }
+  ]
+},
+"signal": {
+  "companyName": "Signal",
+  "alternatives": [
+    {
+      "id": "session",
+      "name": "Session (🌍 Código abierto)",
+      "description": "Mensajería anónima"
+    },
+    {
+      "id": "element",
+      "name": "Element (🇪🇺 Alojado en la UE, código abierto)",
+      "description": "Chat seguro en la red Matrix"
+    }
+  ]
+},
+"slack": {
+  "companyName": "Slack",
+  "alternatives": [
+    {
+      "id": "rocketchat",
+      "name": "Rocket.Chat (🇧🇷 Brasil)",
+      "description": "Plataforma de comunicación de código abierto"
+    },
+    {
+      "id": "element",
+      "name": "Element (🇪🇺 UE)",
+      "description": "Aplicación de colaboración segura"
+    }
+  ]
+},
+"spotify": {
+  "companyName": "Spotify",
+  "alternatives": [
+    {
+      "id": "deezer",
+      "name": "Deezer (🇫🇷 Francia)",
+      "description": "Streaming de música europeo"
+    },
+    {
+      "id": "qobuz",
+      "name": "Qobuz (🇫🇷 Francia)",
+      "description": "Streaming de música en alta resolución"
+    },
+    {
+      "id": "jamendo",
+      "name": "Jamendo (🇫🇷 Francia, Código abierto)",
+      "description": "Plataforma para artistas independientes"
+    }
+  ]
+},
+"steam": {
+  "companyName": "Steam",
+  "alternatives": [
+    {
+      "id": "gog",
+      "name": "GOG.com (🇵🇱 Polonia)",
+      "description": "Tienda de juegos sin DRM"
+    }
+  ]
+},
+"stripe": {
+  "companyName": "Stripe",
+  "alternatives": [
+    {
+      "id": "mollie",
+      "name": "Mollie (🇳🇱 Países Bajos)",
+      "description": "Pasarela de pagos europea"
+    },
+    {
+      "id": "adyen",
+      "name": "Adyen (🇳🇱 Países Bajos)",
+      "description": "Plataforma de pagos global"
+    },
+    {
+      "id": "payplug",
+      "name": "PayPlug (🇫🇷 Francia)",
+      "description": "Solución de pagos europea"
+    }
+  ]
+},
+"survey_monkey": {
+  "companyName": "SurveyMonkey",
+  "alternatives": [
+    {
+      "id": "limesurvey",
+      "name": "LimeSurvey (🇩🇪 Alemania, Código abierto)",
+      "description": "Herramienta de encuestas de código abierto"
+    },
+    {
+      "id": "framaforms",
+      "name": "Framaforms (🇫🇷 Francia, Código abierto)",
+      "description": "Formularios gratuitos y respetuosos con la privacidad"
+    }
+  ]
+},
+"telegram": {
+  "companyName": "Telegram",
+  "alternatives": [
+    {
+      "id": "threema",
+      "name": "Threema (🇨🇭 Suiza)",
+      "description": "Mensajería centrada en la privacidad"
+    },
+    {
+      "id": "session",
+      "name": "Session (🌍 Descentralizado)",
+      "description": "Mensajería anónima"
+      }
+    ]
+  },
+  "tumblr": {
+  "companyName": "Tumblr",
+  "alternatives": [
+    {
+      "id": "writefreely",
+      "name": "WriteFreely (🌍 Código abierto)",
+      "description": "Plataforma de blogs minimalista"
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost (🇬🇧 Reino Unido)",
+      "description": "Software de blogs de código abierto"
+    }
+  ]
+},
+"twitch": {
+  "companyName": "Twitch",
+  "alternatives": [
+    {
+      "id": "peertube",
+      "name": "PeerTube (🌍 Código abierto, alojado en la UE)",
+      "description": "Streaming de vídeo descentralizado"
+    }
+  ]
+},
+"uber": {
+  "companyName": "Uber",
+  "alternatives": [
+    {
+      "id": "blablacar",
+      "name": "BlaBlaCar (🇫🇷 Francia)",
+      "description": "Coches compartidos de larga distancia"
+    },
+    {
+      "id": "bolt",
+      "name": "Bolt (🇪🇪 Estonia)",
+      "description": "Servicio de transporte bajo demanda"
+    },
+    {
+      "id": "freenow",
+      "name": "Free Now (🇩🇪 Alemania)",
+      "description": "Aplicación de reserva de taxis"
+    }
+  ]
+},
+"verizon": {
+  "companyName": "Verizon",
+  "alternatives": [
+    {
+      "id": "telekom",
+      "name": "Deutsche Telekom (🇩🇪 Alemania)",
+      "description": "Operador de telecomunicaciones europeo importante"
+    },
+    {
+      "id": "orange",
+      "name": "Orange (🇫🇷 Francia)",
+      "description": "Operador de telecomunicaciones europeo"
+    }
+  ]
+},
+"whatsapp": {
+  "companyName": "WhatsApp",
+  "alternatives": [
+    {
+      "id": "threema",
+      "name": "Threema (🇨🇭 Suiza)",
+      "description": "Mensajería centrada en la privacidad"
+    },
+    {
+      "id": "element",
+      "name": "Element (🇪🇺 UE)",
+      "description": "Aplicación colaborativa cifrada"
+    }
+  ]
+},
+"wordpress": {
+  "companyName": "WordPress.com",
+  "alternatives": [
+    {
+      "id": "jekyll",
+      "name": "Jekyll (🌍 Código abierto)",
+      "description": "Generador de sitios estáticos"
+    }
+  ]
+},
+"youtube": {
+  "companyName": "YouTube",
+  "alternatives": [
+    {
+      "id": "peertube",
+      "name": "PeerTube (🌍 Código abierto)",
+      "description": "Alojamiento de vídeo descentralizado"
+    }
+  ]
+},
+"yelp": {
+  "companyName": "Yelp",
+  "alternatives": [
+    {
+      "id": "trustedshops",
+      "name": "Trusted Shops (🇩🇪 Alemania)",
+      "description": "Plataforma de reseñas con sede en la UE"
+    }
+  ]
+},
+"zoom": {
+  "companyName": "Zoom",
+  "alternatives": [
+    {
+      "id": "jitsi",
+      "name": "Jitsi Meet (🇪🇺 UE)",
+      "description": "Videoconferencia de código abierto"
+    },
+    {
+      "id": "nextcloudtalk",
+      "name": "Nextcloud Talk (🇪🇺 UE)",
+      "description": "Videollamadas y mensajería seguras"
+    }
+  ]
+}
+}
+}

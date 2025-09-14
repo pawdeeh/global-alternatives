@@ -1,10 +1,10 @@
 // brandData.ts
 import brandsEn from "./locales/en.json";
 import brandsFr from "./locales/fr.json";
-// import brandsDe from "./locales/de.json";
-// import brandsEs from "./locales/es.json";
+import brandsDe from "./locales/de.json";
+import brandsEs from "./locales/es.json";
 
-const SUPPORTED_LANGS = ["en", "fr" /*, "de", "es" */] as const;
+const SUPPORTED_LANGS = ["en", "fr", "de",  "es"] as const;
 type SupportedLang = typeof SUPPORTED_LANGS[number];
 
 export interface UIData {
@@ -56,8 +56,8 @@ interface LocalizedBrandData {
 const LANGUAGE_DATA_RAW: Record<SupportedLang, unknown> = {
   en: brandsEn,
   fr: brandsFr,
-  // de: brandsDe,
-  // es: brandsEs,
+  de: brandsDe,
+  es: brandsEs,
 };
 
 /**
