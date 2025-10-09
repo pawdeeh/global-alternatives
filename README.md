@@ -63,7 +63,7 @@ A browser extension that detects well-known brands on web pages and suggests glo
 
 ## Localization
 
-- Supported languages are defined in `brandData.ts` (`en`, `fr` currently).
+- Supported languages are defined in `brandData.ts` (`en`, `fr`, `de`, `es` currently).
 - Brand names, descriptions, UI texts are localized.
 - To add languages, add JSON files in `locales/` and update `SUPPORTED_LANGS`.
 
