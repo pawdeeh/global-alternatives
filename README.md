@@ -55,7 +55,7 @@ A browser extension that detects well-known brands on web pages and suggests glo
 - **src/importContent.ts** — Detects brands and injects banner.
 - **src/popup.tsx** — Popup UI React component showing alternatives.
 - **src/brandData.ts** — Loads localized brand data and merges fallback English defaults.
-- **locales/** — JSON files for localization (`en.json`, `fr.json`, etc.).
+- **locales/** — JSON files for localization.
 - **src/App.jsx** — React app showing global alternatives, used as popup or options page.
 - **dist/** — Build output folder for the extension.
 
