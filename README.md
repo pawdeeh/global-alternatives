@@ -2,6 +2,7 @@
 
 A browser extension that detects well-known brands on web pages and suggests global alternative services or products. It displays a non-intrusive banner with alternatives and provides a popup UI for quick access to those alternatives.
 
+
 ---
 
 ## Features
