@@ -34,6 +34,8 @@ yarn build       # builds both
 
 Each build uses the same source files and its own manifest. Outputs are written
 to `dist/chrome/` and `dist/firefox/`.
+The Firefox manifest contains the existing add-on ID; keep it unchanged when
+publishing updates.
 
 ## Load locally
 
