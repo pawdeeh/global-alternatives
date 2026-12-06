@@ -11,22 +11,21 @@ function Popup() {
     });
   }, []);
 
-  const alternatives = detectedBrand ? brandData[detectedBrand]?.alternatives : null;
-
-
+  const alternatives = detectedBrand
+    ? brandData.brands[detectedBrand]?.alternatives
+    : null;
   return (
-    <div className="p-4 text-sm text-gray-900 bg-white min-w-[250px]">
+    <div>
       {alternatives ? (
         <div>
-          <p className="mb-2 font-medium">
+          <p>
             Alternatives to <strong>{detectedBrand}</strong>:
           </p>
-          <ul className="list-disc list-inside space-y-1">
+          <ul>
             {alternatives.map((alt) => (
               <li key={alt.url}>
                 <a
                   href={alt.url}
-                  className="text-blue-600 hover:underline"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -37,7 +36,7 @@ function Popup() {
           </ul>
         </div>
       ) : (
-        <p className="text-gray-500">No brand detected on this page.</p>
+        <p>No brand detected on this page.</p>
       )}
     </div>
   );

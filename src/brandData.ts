@@ -17,7 +17,6 @@ export interface BrandAlternative {
   name: string;
   url: string;
   description: string;
-  color?: string;
 }
 
 export interface BrandInfo {

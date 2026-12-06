@@ -1,4 +1,4 @@
-# Global Alternatives Chrome Extension
+# Global Alternatives Browser Extension
 
 A browser extension that detects well-known brands on web pages and suggests global alternative services or products. It displays a non-intrusive banner with alternatives and provides a popup UI for quick access to those alternatives.
 
@@ -16,22 +16,34 @@ A browser extension that detects well-known brands on web pages and suggests glo
 
 ---
 
-## Installation
+## Build
 
-1. Clone or download the repository.
-2. Run `yarn install` to install dependencies.
-3. Build the extension with:
+Install dependencies once:
 
-    ```bash
-    yarn build
-    ```
+```bash
+yarn install
+```
 
-4. Load the unpacked extension in Chrome:
+Build either browser or both:
 
-    - Go to `chrome://extensions/`
-    - Enable **Developer mode**.
-    - Click **Load unpacked**.
-    - Select the `dist` folder inside your project directory.
+```bash
+yarn build:chrome
+yarn build:firefox
+yarn build       # builds both
+```
+
+Each build uses the same source files and its own manifest. Outputs are written
+to `dist/chrome/` and `dist/firefox/`.
+
+## Load locally
+
+- **Chrome:** open `chrome://extensions/`, enable **Developer mode**, choose
+  **Load unpacked**, and select `dist/chrome/`.
+- **Firefox:** open `about:debugging#/runtime/this-firefox`, choose **Load
+  Temporary Add-on**, and select `dist/firefox/manifest.json`.
+
+For store submission, zip the *contents* of the relevant output folder so that
+`manifest.json` is at the ZIP root.
 
 ---
 
@@ -42,23 +54,25 @@ A browser extension that detects well-known brands on web pages and suggests glo
 - Popup UI in `popup.tsx`.
 - Brand data and localization under `brandData.ts` and `locales/`.
 - React used for popup UI.
-- Tailwind CSS configured for styling.
 
 ### Useful Scripts
 
-- `yarn build` — builds the extension using Vite.
+- `yarn build:chrome` — builds the Chrome extension.
+- `yarn build:firefox` — builds the Firefox extension.
+- `yarn build` — builds both browser versions.
 - `yarn dev` — runs a development server (if configured).
 
 ---
 
 ## Project Structure
 
-- **src/importContent.ts** — Detects brands and injects banner.
+- **src/ImportContent.ts** — Detects brands and injects the page banner.
 - **src/popup.tsx** — Popup UI React component showing alternatives.
 - **src/brandData.ts** — Loads localized brand data and merges fallback English defaults.
-- **locales/** — JSON files for localization.
-- **src/App.jsx** — React app showing global alternatives, used as popup or options page.
-- **dist/** — Build output folder for the extension.
+- **src/locales/** — JSON files for localization.
+- **manifests/chrome.json** and **manifests/firefox.json** — Browser-specific
+  extension settings; shared UI and detection code lives in `src/`.
+- **dist/chrome/** and **dist/firefox/** — Build output folders.
 
 ---
 
@@ -81,7 +95,7 @@ A browser extension that detects well-known brands on web pages and suggests glo
 ## Permissions
 
 - Access to `storage` API for saving dismissed banners and detected brand state.
-- Access to active tab to detect current URL and hostname.
+- Host access is defined separately in each browser manifest.
 
 ---
 

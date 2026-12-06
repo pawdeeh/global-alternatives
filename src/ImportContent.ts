@@ -177,10 +177,11 @@ onReady(() => {
   const brand = detectBrand(fullUrl, hostname);
 
   if (!brand) {
+    chrome.storage.local.remove("detectedBrand");
     console.log("No brand detected");
     return;
   }
-
+  chrome.storage.local.set({detectedBrand: brand});
   chrome.storage.local.get("dismissed", (result) => {
     if (result.dismissed === brand) {
       console.log("Banner already dismissed");
